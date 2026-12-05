@@ -25,4 +25,21 @@
     <string name="async_retry">Повторить</string>
     <string name="async_simulate_error">Имитировать ошибку</string>
     <string name="async_error">Не удалось загрузить операции. Попробуйте ещё раз.</string>
+    <string name="history_title">История операций</string>
+    <string name="history_error">Не удалось загрузить операции</string>
+    <string name="retry">Повторить</string>
+    <string name="balance_rubles">Баланс: %1$d ₽</string>
+    <string name="transaction_rubles">%1$d ₽</string>
+    <string name="add_operation">Добавить операцию</string>
+    <string name="history_empty">Операций пока нет</string>
+    <string name="editor_title">Новая операция</string>
+    <string name="income">Доход</string>
+    <string name="expense">Расход</string>
+    <string name="amount">Сумма, ₽</string>
+    <string name="description">Описание</string>
+    <string name="amount_error">Введите положительное целое число</string>
+    <string name="description_error">Введите описание</string>
+    <string name="save_error">Не удалось сохранить операцию. Попробуйте ещё раз.</string>
+    <string name="save">Сохранить</string>
+    <string name="back">Назад</string>
 </resources>

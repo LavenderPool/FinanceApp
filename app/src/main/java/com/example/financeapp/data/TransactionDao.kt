@@ -27,7 +27,7 @@ internal interface TransactionDao {
     @Query("SELECT * FROM transactions WHERE id = :id LIMIT 1")
     suspend fun findById(id: Long): TransactionEntity?
 
-    @Query("SELECT * FROM transactions ORDER BY occurred_at DESC, id DESC")
+    @Query("SELECT * FROM transactions ORDER BY id DESC")
     fun observeAll(): Flow<List<TransactionEntity>>
 
     @Query("SELECT * FROM transactions WHERE type = :type ORDER BY occurred_at DESC, id DESC")
